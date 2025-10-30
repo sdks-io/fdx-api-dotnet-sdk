@@ -48,7 +48,7 @@ namespace FdxApi.Standard
 
         private readonly GlobalConfiguration globalConfiguration;
         private SdkLoggingConfiguration sdkLoggingConfiguration;
-        private const string userAgent = "DotNet SDK, Version: 1.0.0, on OS {os-info}";
+        private const string userAgent = "DotNet SDK, Version: 1.0.1, on OS {os-info}";
         private readonly HttpCallback httpCallback;
         private readonly Lazy<UserConsentController> userConsent;
         private readonly Lazy<AccountInformationController> accountInformation;
